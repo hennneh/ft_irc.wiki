@@ -8,4 +8,4 @@ to figure out:
 - [ ] which commands are specific to operators?
 
 what we know:
-- reference client is [WeeChat](https://weechat.org/)
+- reference client is [WeeChat](https://weechat.org/) -> changed to Adium, as it's the default on 42s iMacs
